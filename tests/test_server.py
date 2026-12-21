@@ -104,9 +104,7 @@ def test_get_index_revalidates_with_etag():
         with urllib.request.urlopen(base + "/") as resp:
             etag = resp.headers["ETag"]
 
-        request = urllib.request.Request(
-            base + "/", headers={"If-None-Match": etag}, method="GET"
-        )
+        request = urllib.request.Request(base + "/", headers={"If-None-Match": etag}, method="GET")
         with pytest.raises(urllib.error.HTTPError) as exc:
             urllib.request.urlopen(request)
 

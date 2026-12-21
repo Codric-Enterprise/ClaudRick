@@ -1,4 +1,4 @@
-# Claude Commands Pack — 78 commands
+# Claude Commands Pack — 79 commands
 
 For each command: the **slash form** works in Claude Code (type `/name your input`);
 the **prompt** below it is what to paste into a normal claude.ai chat (replace
@@ -273,6 +273,9 @@ and `pros-cons`/`proscons` do the same job — keep whichever you prefer.
 
 ### /proofread
 > Proofread the text below. Return the corrected version, preserving the author's meaning, tone, and voice — fix only grammar, spelling, punctuation, and obvious slips. Then list the notable changes you made. {your input}
+
+### /prd
+> Write a PRD for the feature below — before any code. Produce exactly these sections: Problem, Goal, Non-goals, Users & use case, Requirements (testable statements), Constraints (what the existing codebase imposes), and Open questions (what you can't resolve without me). Keep it to one screen; if the feature is too small for a PRD, say so and suggest /brief or /code instead. Don't write or edit code. {your input}
 
 ### /glossary
 > Scan the text below for jargon, acronyms, and dense domain terms. Return a glossary: each term with a one-line plain-language definition as used in this context. Sort alphabetically. {your input}
